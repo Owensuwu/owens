@@ -1,0 +1,11 @@
+AUFHEBUNG — cuaderno de Owens (sitio estático: HTML + CSS + JS, sin frameworks)
+
+SUBIR: copia TODA esta carpeta a tu hosting (index.html en la raíz). Para probar en local: python3 -m http.server
+EDITAR SIN PYTHON  -> config.js (enlace de Drive, usuario/repos de GitHub, capturas de Twitter)
+                   -> main.js  (textos "sobre mí", descripciones de cine de respaldo)
+IMÁGENES QUE FALTAN (la página muestra un hueco con el nombre esperado hasta que las pongas):
+  img/pinturas/p02.jpg … p05.jpg                       (p01 ya está: tu fondo)
+  img/posters/potemkin.jpg, modern-times.jpg, un-chien-andalou.jpg, nazi-spy.jpg, wrath-of-god.jpg
+  img/tweets/*.png  (y añádelas a config.js)
+REGENERAR data.js desde el ODT (aleyas, reseñas, playlists, cine, biblioteca): python3 tools/build.py contenido.odt
+AVISO: el árabe de las aleyas está sin tashkeel; verifícalo contra tanzil.net o quran.com antes de publicar.
